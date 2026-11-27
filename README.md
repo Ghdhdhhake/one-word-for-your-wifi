@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/ghdhdhhake/one-word-for-your-wifi/rank.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
 [![reward](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/ghdhdhhake/one-word-for-your-wifi/reward.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
 
-One word for the Wi-Fi: betrayal — it leaves during the final episode. A tiny deterministic Python program that writes the word to /output/entry.txt.
+One word for the Wi-Fi: ornamental — beautiful lights, no function. A tiny deterministic Python program that writes the word to /output/entry.txt.
 
 ## Run it
 
