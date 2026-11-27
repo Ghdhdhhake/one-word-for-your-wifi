@@ -2,22 +2,23 @@
 """Entry program for the make.fun contest "One Word for Your Wi-Fi".
 
 The contest asks for a single word that describes your Wi-Fi. The word
-chosen here is "betrayal": the connection is warm and loyal all day,
-then drops out during the final episode, right at the cliffhanger.
+chosen here is "ornamental": the router sits on the shelf with its
+pretty lights blinking away, lovely to look at — and that is roughly
+where its contribution ends.
 
 The program writes that one word, with no trailing newline, to
 entry.txt inside the output directory (MAKEFUN_OUTPUT_DIR, or /output
 when the variable is not set). Standard library only.
 
 Contest gate: entry.txt must be UTF-8 text of 1 to 20 characters and a
-single word. "betrayal" is 8 characters, so it sits comfortably inside
+single word. "ornamental" is 10 characters, so it sits comfortably inside
 the gate; the program asserts the length before writing so a future
 edit of WORD can never silently produce an out-of-gate entry.
 """
 
 import os
 
-WORD = "betrayal"
+WORD = "ornamental"
 
 
 def main() -> None:
