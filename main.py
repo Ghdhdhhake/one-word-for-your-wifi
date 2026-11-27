@@ -6,6 +6,11 @@ chosen here is "ornamental": the router sits on the shelf with its
 pretty lights blinking away, lovely to look at — and that is roughly
 where its contribution ends.
 
+Why this word: the entry originally used "betrayal", but that word was
+already held by an earlier entry from another account, so this entry
+switches to a distinct word of its own — ornamental: beautiful
+lights, no function.
+
 The program writes that one word, with no trailing newline, to
 entry.txt inside the output directory (MAKEFUN_OUTPUT_DIR, or /output
 when the variable is not set). Standard library only.
